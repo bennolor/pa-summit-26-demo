@@ -1,0 +1,10 @@
+numpy
+matplotlib
+scipy
+scikit-learn
+jupyter
+rise
+ipykernel
+ipywidgets
+nbformat
+jupyterlab-rise
